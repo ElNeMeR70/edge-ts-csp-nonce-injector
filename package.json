@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/edge-ts-csp-nonce-injector",
+  "version": "1.0.0",
+  "description": "Cryptographic per-request CSP nonce generator and hardened HTTP security headers.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
